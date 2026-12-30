@@ -1,0 +1,72 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Yarlley Lucas" width="100%">
+</picture>
+
+### I build Windows software, and most of it lives close to games.
+
+I'm a Computer Science student at Faculdade Católica da Paraíba, in Brazil. My recent work includes a mod that adds tag team fights to Mortal Kombat XL, a PlayStation 2 fighting game rebuilt as a Windows program, and a system optimizer that shows every change before making it.
+
+My three main projects come with an installer, documentation in English and Portuguese, and a changelog. Their READMEs also say what is still untested or unsupported.
+
+<br>
+
+## Selected work
+
+<a href="https://github.com/yarlleyzin/MKX-TAG"><img src="https://raw.githubusercontent.com/yarlleyzin/MKX-TAG/main/docs/images/banner.png" alt="MKX TAG banner: Tag Team, local 2v2 combat for Mortal Kombat XL" width="100%"></a>
+
+### [MKX TAG](https://github.com/yarlleyzin/MKX-TAG)
+
+Local two-on-two fights for Mortal Kombat XL, chosen from the game's own menu. You can swap fighters mid-fight, call assists and cancel a hit into your partner's combo. The mod works in memory, changes no game file, and uninstalls with one click.
+
+**C++ · Direct3D 11 · Win32 · C# installer** &nbsp;/&nbsp; [Trailer](https://github.com/user-attachments/assets/87bac18b-e665-4762-abc5-6b6560991b4e) &nbsp;/&nbsp; [Releases](https://github.com/yarlleyzin/MKX-TAG/releases)
+
+<br>
+
+<a href="https://github.com/yarlleyzin/Mamodo-Battles-Recompiled"><img src="https://raw.githubusercontent.com/yarlleyzin/Mamodo-Battles-Recompiled/main/docs/images/banner.jpg" alt="Mamodo Battles Recompiled banner: PlayStation 2 to Windows x64" width="100%"></a>
+
+### [Mamodo Battles Recompiled](https://github.com/yarlleyzin/Mamodo-Battles-Recompiled)
+
+An unofficial Windows version of a PlayStation 2 fighting game, built on the open-source [ps2-native-recomp](https://github.com/exoteric33/ps2-native-recomp). I made the launcher, the installer and the tools that prepare the game from the player's own disc image, with widescreen, internal resolution up to 4K and an optional texture remaster. No game files are included.
+
+**C# · WPF · Python · PyTorch · PowerShell** &nbsp;/&nbsp; [Releases](https://github.com/yarlleyzin/Mamodo-Battles-Recompiled/releases)
+
+<br>
+
+<a href="https://github.com/yarlleyzin/vialum-downloads"><img src="https://raw.githubusercontent.com/yarlleyzin/vialum-downloads/main/assets/cover-en.png" alt="Vialum cover: Optimize Windows. Stay in control." width="100%"></a>
+
+### [Vialum](https://github.com/yarlleyzin/vialum-downloads)
+
+A Windows 10 and 11 optimizer built on one rule: nothing changes until you've seen it. Each tweak lists its evidence, its risks and how to undo it, and the original value is saved first. The app is free and closed source; the repository hosts its downloads, documentation and website.
+
+**.NET · WPF · xUnit · Inno Setup** &nbsp;/&nbsp; [Website](https://yarlleyzin.github.io/vialum-downloads/) &nbsp;/&nbsp; [Releases](https://github.com/yarlleyzin/vialum-downloads/releases)
+
+<br>
+
+## What I work with
+
+<table>
+  <tr><td><b>Languages</b></td><td>C++, C#, Python, PowerShell, JavaScript, HTML and CSS</td></tr>
+  <tr><td><b>Desktop</b></td><td>.NET, WPF, Win32</td></tr>
+  <tr><td><b>Games</b></td><td>Direct3D 11, runtime modding, static recompilation tooling</td></tr>
+  <tr><td><b>Shipping</b></td><td>Git, GitHub Releases, GitHub Pages, Inno Setup</td></tr>
+</table>
+
+Earlier coursework is here too: an [event manager in Python](https://github.com/yarlleyzin/ProjetoUnidade3) and a set of [JavaScript exercises](https://github.com/yarlleyzin/Atv-JavaScript).
+
+<br>
+
+## In numbers
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yarlleyzin/yarlleyzin/stats/stats-dark.svg">
+  <img src="https://raw.githubusercontent.com/yarlleyzin/yarlleyzin/stats/stats-light.svg" alt="Public releases, release downloads and share of code by language" width="100%">
+</picture>
+
+<sub>Public repositories only, by bytes of code. Redrawn weekly by [a small script](scripts/stats.py) in this repository.</sub>
+
+<br>
+
+---
+
+I'm open to opportunities in software and game development, in Brazil or abroad. [Open an issue here](https://github.com/yarlleyzin/yarlleyzin/issues/new) to get in touch.
