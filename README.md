@@ -83,4 +83,4 @@ Earlier coursework is here too: an [event manager in Python](https://github.com/
 
 ---
 
-I'm open to software development opportunities, in Brazil or abroad. [Open an issue here](https://github.com/yarlleyzin/yarlleyzin/issues/new) to get in touch.
+I'm open to software development opportunities, in Brazil or abroad. [Message me on LinkedIn](https://www.linkedin.com/in/yarlley-lucas-32a2a4459/) to get in touch.
